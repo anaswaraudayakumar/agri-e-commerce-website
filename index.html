@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-commerce-website</title>
+  <!-- css  -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- bootstrap cdn css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- fontawsome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg bg-success-subtle">
+    <div class="container-fluid">
+      <a class="navbar-brand text-success fs-4 fw-bolder" href="#">AgriCArt</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item text-success">
+            <a class="nav-link active text-success" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="#about">About Us</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-success" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Our Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item text-success" href="#ourservices">Our works</a></li>
+              <li><a class="dropdown-item text-success" href="#Photo">Blog</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item text-success" href="#">Community </a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-success" href="#contact">Contact</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2 text-success" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- about -->
+  <section id="home">
+    <div class="container-fluid text-warning">
+      <!-- <div class="col-md-6"> -->
+      <div class="row justify-content-center">
+        <div class="col col-md-8 col-lg-6">
+          <h1 style="text-align: center;padding-top: 32%;color: rgb(255, 251, 41);">Welcome to AgriCArt</h1>
+          <p class="mb-4" style="color: rgb(255, 255, 255);font-size: 18px;">Lorem ipsum, dolor sit amet consectetur
+            adipisicing elit. Voluptas necessitatibus laudantium accusamus
+            officia. Dolore possimus iusto perspiciatis laboriosam! Odit consequuntur saepe corporis possimus id, sequi
+            aut dolorem cum. Nam, perspiciatis!</p>
+
+          <div class="d-flex justify-content-center gap-3">
+            <a href="" class="btn btn-success">Get Started</a>
+            <a href="" class="btn btn-outline-success">About Us</a>
+          </div>
+        </div>
+      </div>
+    </div>>
+
+
+  </section>
+  <!-- landing -->
+
+  <!-- services  -->
+  <h1 style="color: green; text-align: center; margin-top:48px;">Our Services</h1>
+  <!-- vh-100 centers it vertically, py-5 ensures it doesn't touch the edges on mobile -->
+  <div id="ourservices">
+    <section class="services d-flex align-items-center justify-content-center py-5 min-vh-100">
+      <div class="container">
+  
+        <!-- row-cols-1: stacks on mobile
+           row-cols-md-2: 2 cards on tablet
+           row-cols-lg-3: 3 cards on desktop
+           g-4: responsive gap between cards -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+  
+          <!-- Card 1 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="./images/landscap.jpg" class="card-img-top" style="height: 200px; object-fit: cover;"
+                alt="landscape">
+              <div class="card-body d-flex flex-column text-center">
+                <h5 class="card-title">Landscape Design & Installation</h5>
+                <p class="card-text">Our team of experienced will work closely with you to design your perfect garden.</p>
+                <a href="#" class="btn btn-success mt-auto">Read More &rarr;</a>
+              </div>
+            </div>
+          </div>
+  
+          <!-- Card 2 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="./images/irrigation.jpg" class="card-img-top" style="height: 200px; object-fit: cover;"
+                alt="irrigation">
+              <div class="card-body d-flex flex-column text-center">
+                <h5 class="card-title">Irrigation System Installation & Repair</h5>
+                <p class="card-text">Expert installation and maintenance of smart watering systems.</p>
+                <a href="#" class="btn btn-success mt-auto">Read More &rarr;</a>
+              </div>
+            </div>
+          </div>
+  
+          <!-- Card 3 -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img src="./images/garden-maintenance-service-500x500.webp" class="card-img-top"
+                style="height: 200px; object-fit: cover;" alt="garden">
+              <div class="card-body d-flex flex-column text-center">
+                <h5 class="card-title">Garden Maintenance Service</h5>
+                <p class="card-text">Reliable seasonal care to keep your landscape healthy and beautiful.</p>
+                <a href="#" class="btn btn-success mt-auto">Read More &rarr;</a>
+              </div>
+            </div>
+          </div>
+  
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- products -->
+   <!-- about -->
+    <section id="about">
+      <div class="container my-5 py-5">
+        <div class="row">
+          <div class="col-md-6 ">
+            <img width="470px" height="300px" src="./images/Canva-Farmer-in-sugar-beet-field-1-scaled.webp" alt="farmer">
+          </div>
+          <div class="col-md-6">
+            <h3 class="fs-3 mb-0 text-success">About Us</h3>
+            <h2 class="display-6 fw-bold">AgriCArt A digital Agricultural companion</h2>
+            <p clas="lead-mb-4">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quod odit repellat dignissimos explicabo dolorem, excepturi nesciunt eaque ad quia architecto nostrum porro culpa dicta, itaque praesentium inventore quae quas.</p>
+            <p clas="lead-mb-4">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam quod odit repellat dignissimos explicabo dolorem, excepturi nesciunt eaque ad quia architecto nostrum porro culpa dicta, itaque praesentium inventore quae quas.</p>
+            <a href="" class="btn btn-outline-success px-4">More About Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  <!-- photo section  -->
+  <div id="Photo">
+    <h1 style="color: green; text-align: center; margin-top:48px;">Our Works</h1>
+    <div id="carouselExampleIndicators" class="carousel slide mt-5 mx-5 ">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+          aria-label="Slide 4"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./images/farming1.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item ">
+          <img src="./images/farming2.webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./images/farming3.webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./images/young-female-organic-farmer.jpg" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+  <!--  contact us -->
+    <section id="contact">
+      <div class="container my-5 py-5">
+        <div class="row">  
+          <div class="col-12">
+            <h3 class="fs-3 mb-0 text-success text-center">Contact Us</h3>
+            <h2 class="display-6 fw-bold text-center">Have some Question?</h2>
+            <p class="lead-mb-4 text-center">Lorem ipsum dolor sit, amet consectetur adipisicing
+            </p>
+          </div>
+        </div>
+        <div class="row">
+        <div class="col-md-6">
+          <img width="470px" height="300px" src="./images/young-female-organic-farmer.jpg" alt="women">
+        </div>
+        <div class="col-md-6">
+          <form action="">
+            <form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Phone number</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-success">Submit</button>
+</form>
+          </form>
+        </div> 
+        </div>
+      </div>
+    </section>
+    <!-- footer -->
+  <footer class="footer bg-success pt-3">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <h2 class="lead-text-center text-white">copyright @2026 all right rederved</h2>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- js cdn for bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
